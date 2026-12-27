@@ -110,7 +110,7 @@ $('q').oninput=draw;$('sort').onchange=draw;$('msg').oninput=link;
 $('open').onclick=()=>$('dlg').showModal();$('close').onclick=()=>$('dlg').close();
 $('clear').onclick=()=>{cart={};sync();draw()};
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(text());$('hint').textContent='Kopiert. Jetzt im Telegram-Chat einfügen.'}catch{$('txt').value=text();$('txt').hidden=false;$('txt').select();$('hint').textContent='Bitte den Text markieren und kopieren.'}};
-$('shelf').innerHTML=[25,1,60,141,222,13,109,231].map(i=>im(by[i])).join('');
+$('shelf').innerHTML=[25,26,60,141,222,13,109,231].filter(i=>by[i]).map(i=>im(by[i])).join('');
 $('tg').hidden=!TELEGRAM;
 const start=d=>{let c=d?.cart;if(!c)try{c=JSON.parse(localStorage.getItem('cart'))}catch{}
   load(c);if(d?.cart){cat=d.cat;$('q').value=d.q;$('sort').value=d.s;$('msg').value=d.m}draw();sync()};

@@ -1,6 +1,5 @@
 const CATS=["Neon- & Dekolicht", "Lampen & Leuchten", "Lichterketten", "Lichtervorhänge & Weihnachtsdeko", "Strom & Laden", "Smart Home", "Audio & Video", "PC- & Handyzubehör", "Uhren & Wecker", "Haushalt & Werkzeug", "Haustier & Aquarium", "Beauty, Gesundheit & Fitness", "Auto", "Spielzeug & Kinder", "Basteln, Party & Geschenke"];
 const ITEMS=[
-{"id": 1, "ids": "1", "n": "LED-Neonschild „Neon Mood Light“, Motiv Hund auf Surfbrett, USB", "c": 0, "q": 1, "p": 16.15, "o": 32.29, "same": 0, "d": ["Mit Kabel und Montageset", "Noch nicht getestet"], "s": [0, 0, 3]},
 {"id": 2, "ids": "2, 4", "n": "Neonlicht „Neon Mood Light“ (LED)", "c": 0, "q": 2, "p": 9.5, "o": 18.99, "same": 0, "d": ["Motiv in der Schachtel nicht sichtbar"], "s": [1, 0, 3]},
 {"id": 3, "ids": "3", "n": "Neonlicht „Neon Mood Light“ (LED) (Schachtel 2)", "c": 0, "q": 1, "p": 9.5, "o": 18.99, "same": 0, "d": ["Motiv in der Schachtel nicht sichtbar", "Schachtel am Rand beschädigt"], "s": [2, 0, 3]},
 {"id": 5, "ids": "5", "n": "Neonlicht „Neon Mood Light“ (LED) (Schachtel 4)", "c": 0, "q": 1, "p": 9.5, "o": 18.99, "same": 0, "d": ["Motiv in der Schachtel nicht sichtbar", "Schachtel beschädigt und geklebt"], "s": [3, 0, 3]},
